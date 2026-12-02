@@ -1,5 +1,10 @@
 ### CHANGE LOG:
 
+**3.2.11 December 2, 2026:**
+- Update Composer installer hash for Scrutinizer.
+- Add maintenance status to README.
+- Upgrade copyright year.
+
 **3.2.10 October 20, 2025:**
 - Improve scrutinizer config to use Composer 2.
 - Update Readme.
